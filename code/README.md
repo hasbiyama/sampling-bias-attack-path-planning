@@ -1,7 +1,7 @@
-# Code: The Sampling Bias of Attack-Path Planning
+# Code
 
-Python implementation behind the paper. The package is `segdec`; the top-level
-scripts are the drivers that reproduce each table and figure.
+Python implementation: the `segdec` package plus the top-level drivers that
+reproduce the results and figures.
 
 ## Install
 
