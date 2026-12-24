@@ -1,0 +1,5 @@
+services:
+  honeypot:
+    build: .
+    privileged: true
+    command: ["bash", "/acl_setup.sh"]

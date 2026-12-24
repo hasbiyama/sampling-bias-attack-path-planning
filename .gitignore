@@ -1,0 +1,22 @@
+# Python / build artefacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.pytest_cache/
+
+# LaTeX intermediate files
+*.aux
+*.log
+*.out
+*.toc
+*.blg
+
+# Large optional data (download separately from the referenced source)
+code/data/
+*.gz
+
+# Manuscript and internal notes are not part of this code repository
+/sampling-bias-attack-path-planning.tex
+/sampling-bias-attack-path-planning.pdf
+/notes.md
